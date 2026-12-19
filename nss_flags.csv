@@ -1,0 +1,64 @@
+solution_id,source_id,source_id_secondary,solution_type,transit_id,al_ccd_used,al_used,g_used,bp_used,rp_used,rv_used
+4329405996008423489,2546630699873483008,0,SB1,15791442593239101,,false,false,false,false,true
+4329405996008423489,2546630699873483008,0,SB1,15801183404844293,,false,false,false,false,true
+4329405996008423489,2546630699873483008,0,SB1,25723204904436774,,false,false,false,false,true
+4329405996008423489,2546630699873483008,0,Orbital,25723204904436774,"(false, true, true, true, true, true, true, false, false, false)",true,false,false,false,false
+4329405996008423489,2546630699873483008,0,Orbital,25727297197491046,"(false, true, true, true, true, true, true, true, true, false)",true,false,false,false,false
+4329405996008423489,2546630699873483008,0,Orbital,30817949344109990,"(false, true, true, true, true, true, true, true, false, true)",true,false,false,false,false
+4329405996008423489,2546630699873483008,0,Orbital,30827690265157888,"(false, true, false, true, true, true, true, true, true, true)",true,false,false,false,false
+4329405996008423489,2546630699873483008,0,Orbital,30831782563861726,"(false, true, true, true, true, true, true, true, true, true)",true,false,false,false,false
+4329405996008423489,2546630699873483008,0,SB1,30841523305079033,,false,false,false,false,true
+4329405996008423489,2546630699873483008,0,Orbital,30841523305079033,"(false, true, true, true, true, true, true, true, true, true)",true,false,false,false,false
+4329405996008423489,2546630699873483008,0,Orbital,31408592938479662,"(false, true, true, true, true, true, true, true, true, false)",true,false,false,false,false
+4329405996008423489,2546630699873483008,0,Orbital,31412685242806585,"(false, true, true, true, true, true, true, true, true, true)",true,false,false,false,false
+4329405996008423489,2546630699873483008,0,Orbital,33526443572503193,"(false, true, true, true, true, true, true, true, true, true)",true,false,false,false,false
+4329405996008423489,2546630699873483008,0,Orbital,41293793483437165,"(false, true, true, true, true, true, true, true, true, true)",true,false,false,false,false
+4329405996008423489,2546630699873483008,0,Orbital,41297885749485662,"(false, true, true, true, true, true, true, true, false, true)",true,false,false,false,false
+4329405996008423489,2546630699873483008,0,Orbital,43947047322927823,"(false, true, true, false, true, true, true, true, true, false)",true,false,false,false,false
+4329405996008423489,2546630699873483008,0,Orbital,43951139614007744,"(false, true, true, true, true, true, true, true, true, true)",true,false,false,false,false
+4329405996008423489,2546630699873483008,0,Orbital,51441688794900321,"(false, true, true, true, true, true, true, true, false, true)",true,false,false,false,false
+4329405996008423489,2546630699873483008,0,SB1,51445781093602464,,false,false,false,false,true
+4329405996008423489,2546630699873483008,0,Orbital,51445781093602464,"(false, true, true, true, true, true, true, true, true, false)",true,false,false,false,false
+4329405996008423489,2546630699873483008,0,SB1,52520127284397083,,false,false,false,false,true
+4329405996008423489,2546630699873483008,0,Orbital,52520127284397083,"(false, true, true, true, true, true, true, true, true, false)",true,false,false,false,false
+4329405996008423489,2546630699873483008,0,Orbital,52524219581904478,"(false, true, true, false, true, true, true, true, true, true)",true,false,false,false,false
+4329405996008423489,2546630699873483008,0,Orbital,54320439097341453,"(false, true, true, true, true, true, true, true, true, true)",true,false,false,false,false
+4329405996008423489,2546630699873483008,0,SB1,61953435980718681,,false,false,false,false,true
+4329405996008423489,2546630699873483008,0,Orbital,63138157107238010,"(false, true, true, true, true, true, true, true, true, true)",true,false,false,false,false
+4329405996008423489,2546630699873483008,0,Orbital,64699538673508457,"(false, true, true, true, true, true, true, true, true, false)",true,false,false,false,false
+4329405996008423489,2546630699873483008,0,Orbital,64703630981109193,"(false, true, true, true, true, true, true, true, true, true)",true,false,false,false,false
+4329405996008423489,2546630699873483008,0,SB1,72169616890156889,,false,false,false,false,true
+4329405996008423489,2546630699873483008,0,Orbital,72169616890156889,"(false, true, true, true, true, true, true, true, true, true)",true,false,false,false,false
+4329405996008423489,2546630699873483008,0,SB1,73565626923636257,,false,false,false,false,true
+4329405996008423489,2546630699873483008,0,Orbital,73565626923636257,"(false, true, true, true, true, true, true, false, true, true)",true,false,false,false,false
+4329405996008423489,2546630699873483008,0,Orbital,75099663832584935,"(false, true, true, true, true, true, true, true, true, true)",true,false,false,false,false
+4329405996008423489,2546630699873483008,0,Orbital,75103756108747565,"(false, true, true, false, true, true, true, true, true, true)",true,false,false,false,false
+4329405996008423489,2546630699873483008,0,Orbital,82677295451349375,"(false, true, true, true, true, true, true, true, true, true)",true,false,false,false,false
+4329405996008423489,2546630699873483008,0,Orbital,82681387708487101,"(false, true, true, true, true, true, true, true, false, true)",true,false,false,false,false
+4329405996008423489,2546630699873483008,0,Orbital,84118576558679400,"(false, true, true, true, true, true, true, true, true, true)",true,false,false,false,false
+4329405996008423489,2546630699873483008,0,SB1,85427511499052058,,false,false,false,false,true
+4329405996008423489,2546630699873483008,0,Orbital,85427511499052058,"(false, true, true, true, true, true, true, true, true, true)",true,false,false,false,false
+4329405996008423489,2546630699873483008,0,SB1,85431603775719104,,false,false,false,false,true
+4329405996008423489,2546630699873483008,0,Orbital,85431603775719104,"(false, true, true, true, true, true, true, true, true, false)",true,false,false,false,false
+4329405996008423489,2546630699873483008,0,SB1,92935919596229436,,false,false,false,false,true
+4329405996008423489,2546630699873483008,0,Orbital,92935919596229436,"(false, true, true, true, true, true, true, true, true, true)",true,false,false,false,false
+4329405996008423489,2546630699873483008,0,Orbital,94607949293303153,"(false, true, true, true, true, true, true, true, true, true)",true,false,false,false,false
+4329405996008423489,2546630699873483008,0,Orbital,94612041565639139,"(false, true, true, true, true, true, false, true, true, true)",true,false,false,false,false
+4329405996008423489,2546630699873483008,0,Orbital,95852110059419110,"(false, true, true, true, true, true, true, false, true, true)",true,false,false,false,false
+4329405996008423489,2546630699873483008,0,SB1,95856202353140021,,false,false,false,false,true
+4329405996008423489,2546630699873483008,0,Orbital,95856202353140021,"(false, true, true, true, true, true, true, true, true, true)",true,false,false,false,false
+4329405996008423489,2546630699873483008,0,SB1,103415943267382127,,false,false,false,false,true
+4329405996008423489,2546630699873483008,0,Orbital,103415943267382127,"(false, true, true, true, true, true, true, true, true, false)",true,false,false,false,false
+4329405996008423489,2546630699873483008,0,Orbital,103420035562918362,"(false, true, true, true, true, true, true, true, true, true)",true,false,false,false,false
+4329405996008423489,2546630699873483008,0,Orbital,105115314515752706,"(false, true, true, true, true, true, true, true, true, true)",true,false,false,false,false
+4329405996008423489,2546630699873483008,0,SB1,105119406794405550,,false,false,false,false,true
+4329405996008423489,2546630699873483008,0,Orbital,105119406794405550,"(false, true, true, true, true, true, true, true, true, true)",true,false,false,false,false
+4329405996008423489,2546630699873483008,0,Orbital,106124601558835567,"(false, true, true, true, true, true, true, true, true, false)",true,false,false,false,false
+4329405996008423489,2546630699873483008,0,SB1,113720169792716908,,false,false,false,false,true
+4329405996008423489,2546630699873483008,0,Orbital,113720169792716908,"(false, true, true, true, true, true, true, true, true, false)",true,false,false,false,false
+4329405996008423489,2546630699873483008,0,Orbital,116346897370714921,"(false, true, false, true, true, true, true, true, true, true)",true,false,false,false,false
+4329405996008423489,2546630699873483008,0,SB1,116350989673218320,,false,false,false,false,true
+4329405996008423489,2546630699873483008,0,Orbital,116350989673218320,"(false, true, true, false, true, true, true, true, true, false)",true,false,false,false,false
+4329405996008423489,2546630699873483008,0,Orbital,125772601158668973,"(false, true, true, true, true, true, true, true, true, true)",true,false,false,false,false
+4329405996008423489,2546630699873483008,0,SB1,125776693422118546,,false,false,false,false,true
+4329405996008423489,2546630699873483008,0,Orbital,125776693422118546,"(false, true, true, true, true, true, true, true, true, true)",true,false,false,false,false
