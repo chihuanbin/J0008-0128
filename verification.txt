@@ -1,0 +1,7 @@
+Recomputed from the supplied data on 2026-12-17 with Python 3.12. All 18 numerical CSV/JSON files were byte-identical between two complete calculations.
+PASS  RV, transit and Gaia RVS scores, distances and power
+PASS  452 CCDs, flags, transit compression, arm contrast and night scores
+PASS  1116 grid points, 84 refinements, 20 controls and 13 sensitivity fits
+PASS  initial elements, integration differences and finite-time checks
+PASS  period shifts, 432 trajectories and 36 phase-averaged frequencies
+PASS  72 trial dates and 36 forecast distances, power and thresholds
